@@ -4,6 +4,7 @@ This reproduces this issue: https://github.com/kubb-labs/kubb/issues/2654
 
 ## Steps
 
+- Run `pnpm i` from the root to install all dependencies
 - Run `pnpm generate:api` from the root
 - Files will be generated in `packages/api/api-figma/src/lib/generated`
 - The generated types will be empty interfaces
