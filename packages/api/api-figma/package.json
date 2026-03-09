@@ -1,0 +1,25 @@
+{
+  "name": "api-figma",
+  "private": false,
+  "version": "0.0.0",
+  "main": "src/lib/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "check-types": "tsc --noEmit",
+    "generate:api": "kubb generate"
+  },
+  "devDependencies": {
+    "@figma/rest-api-spec": "0.35.0",
+    "config-eslint": "workspace:*",
+    "config-typescript": "workspace:*",
+    "@kubb/cli": "catalog:",
+    "@kubb/core": "catalog:",
+    "@kubb/plugin-client": "catalog:",
+    "@kubb/plugin-oas": "catalog:",
+    "@kubb/plugin-ts": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-tsconfig-paths": "catalog:"
+  }
+}

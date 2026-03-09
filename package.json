@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "name": "kubb-bug-repro",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "dev:stst": "turbo dev:stst",
+    "dev:atst": "turbo dev:atst",
+    "dev:mock": "turbo dev:mock",
+    "lint": "turbo lint",
+    "preview": "turbo preview",
+    "format": "prettier --write \"**/*.{ts,tsx,md,mdx}\"",
+    "check-types": "turbo check-types",
+    "prepare": "husky",
+    "publish-packages": "turbo build --concurrency 50% && changeset version && changeset publish",
+    "gen": "turbo gen",
+    "generate:api": "turbo generate:api",
+    "generate:types": "turbo generate:types",
+    "learn": "pnpm dev --filter @folksam/docs-learn-host-app"
+  },
+  "devDependencies": {
+    "@changesets/cli": "catalog:",
+    "@turbo/gen": "catalog:",
+    "@types/node": "catalog:",
+    "changesets-gitlab": "catalog:",
+    "husky": "catalog:",
+    "prettier": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=18"
+  }
+}

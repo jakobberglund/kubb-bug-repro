@@ -1,0 +1,13 @@
+{
+  "name": "config-typescript",
+  "version": "0.1.0",
+  "description": "Typescript configuration",
+  "main": "base.json",
+  "files": [
+    "base.json"
+  ],
+  "publishConfig": {
+    "access": "restricted",
+    "registry": "https://repo-tos.intern.folksam.se/artifactory/api/npm/devport-npm-local/"
+  }
+}
